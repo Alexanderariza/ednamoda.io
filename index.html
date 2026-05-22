@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edna Moda — Bolsos & Accesorios de Diseño</title>
+  <meta name="description" content="Bolsos y accesorios de diseño artesanal. Piezas únicas que fusionan elegancia atemporal con el carácter de la mujer contemporánea."/>
+  <meta name="keywords" content="bolsos diseño, accesorios moda, bandoleras, carteras, moda española"/>
+
+  <!-- Schema Markup: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Edna Moda",
+    "url": "https://www.ednamoda.com",
+    "logo": "https://www.ednamoda.com/Fusion_black.png",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+34614552289",
+      "contactType": "Customer Service",
+      "availableLanguage": ["Spanish", "English"]
+    },
+    "sameAs": ["https://www.instagram.com/ednamoda", "https://www.pinterest.com/ednamoda"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "url": "https://www.ednamoda.com",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.ednamoda.com/products?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Bolso Sol",
+    "description": "Bolso de hombro con diseño atemporal y patrón entrelazado.",
+    "image": "https://res.cloudinary.com/ednamoda/image/upload/v1773326219/productos/gs5lln3izndx3buxagzl.jpg",
+    "brand": {"@type": "Brand", "name": "Edna Moda"},
+    "offers": {
+      "@type": "Offer",
+      "price": "49.90",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "47"
+    }
+  }
+  </script>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Edna Moda — Bolsos & Accesorios de Diseño"/>
+  <meta property="og:description" content="Piezas únicas que fusionan elegancia atemporal con carácter contemporáneo."/>
+  <meta property="og:image" content="https://res.cloudinary.com/ednamoda/image/upload/q_90/f_auto/v1774679114/ElartedeldelTrenzado_h4vwoo.png"/>
+  <meta property="og:url" content="https://www.ednamoda.com"/>
+  <meta property="og:type" content="website"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet"/>
+
+  <style>
+    :root {
+      --cream: #F5F0EB;
+      --warm-white: #FAFAF7;
+      --charcoal: #1A1A18;
+      --soft-black: #2C2C2A;
+      --gold: #C4A96D;
+      --gold-light: #D4BB85;
+      --muted: #8C8878;
+      --border: #E2DDD6;
+      --red-accent: #C4453A;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--warm-white); color: var(--soft-black); font-size: 15px; line-height: 1.6; }
+
+    /* ANNOUNCEMENT BAR */
+    .announcement-bar { background: var(--charcoal); color: var(--gold-light); text-align: center; padding: 9px 16px; font-size: 12px; letter-spacing: 0.1em; }
+    .announcement-bar a { color: var(--gold-light); text-decoration: underline; }
+
+    /* HEADER */
+    header { position: sticky; top: 0; z-index: 100; background: rgba(250,250,247,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .header-inner { max-width: 1400px; margin: 0 auto; padding: 0 24px; height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .logo { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; letter-spacing: 0.2em; color: var(--charcoal); text-decoration: none; text-transform: uppercase; white-space: nowrap; }
+    .logo span { color: var(--gold); }
+    nav.desktop-nav { display: flex; align-items: center; gap: 28px; }
+    nav.desktop-nav a { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--soft-black); text-decoration: none; position: relative; padding-bottom: 2px; font-weight: 400; }
+    nav.desktop-nav a::after { content:''; position:absolute; bottom:0; left:0; width:0; height:1px; background:var(--gold); transition:width 0.3s ease; }
+    nav.desktop-nav a:hover::after { width:100%; }
+    nav.desktop-nav a.new { color: var(--red-accent); font-weight: 500; }
+    .header-actions { display: flex; align-items: center; gap: 2px; }
+    .header-actions button, .header-actions a { display:flex; align-items:center; justify-content:center; width:44px; height:44px; border:none; background:transparent; cursor:pointer; color:var(--soft-black); text-decoration:none; border-radius:50%; transition:background 0.2s; position:relative; }
+    .header-actions button:hover, .header-actions a:hover { background: var(--cream); }
+    .cart-badge { position:absolute; top:6px; right:6px; background:var(--gold); color:white; font-size:9px; font-weight:600; width:16px; height:16px; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+    .mobile-menu-btn { display: none; }
+    @media (max-width: 900px) { nav.desktop-nav { display: none; } .mobile-menu-btn { display: flex; } }
+
+    /* HERO */
+    .hero { position:relative; height:95vh; max-height:1000px; overflow:hidden; background:var(--charcoal); }
+    .hero-slides { position:absolute; inset:0; }
+    .hero-slide { position:absolute; inset:0; opacity:0; transition:opacity 1.2s ease-in-out; }
+    .hero-slide.active { opacity:1; }
+    .hero-slide img { width:100%; height:100%; object-fit:cover; object-position:center top; }
+    .hero-overlay { position:absolute; inset:0; background:linear-gradient(to bottom, rgba(26,26,24,0.1) 0%, rgba(26,26,24,0.25) 40%, rgba(26,26,24,0.68) 100%); }
+    .hero-content { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; padding:64px 24px; text-align:center; z-index:5; }
+    .hero-eyebrow { font-size:11px; letter-spacing:0.3em; text-transform:uppercase; color:var(--gold-light); margin-bottom:16px; font-weight:400; }
+    .hero h1 { font-family:'Cormorant Garamond',serif; font-size:clamp(52px,8vw,96px); font-weight:300; color:white; line-height:1.0; letter-spacing:0.04em; margin-bottom:16px; }
+    .hero h1 em { font-style:italic; color:var(--gold-light); }
+    .hero-tagline { font-size:clamp(14px,2vw,17px); color:rgba(255,255,255,0.82); font-weight:300; max-width:460px; margin-bottom:36px; line-height:1.6; }
+    .hero-ctas { display:flex; gap:14px; flex-wrap:wrap; justify-content:center; }
+    .btn-primary { background:var(--gold); color:white; border:none; padding:14px 36px; font-size:12px; letter-spacing:0.15em; text-transform:uppercase; font-family:'DM Sans',sans-serif; font-weight:500; text-decoration:none; cursor:pointer; transition:background 0.3s, transform 0.2s; display:inline-flex; align-items:center; min-height:44px; }
+    .btn-primary:hover { background:var(--gold-light); transform:translateY(-1px); }
+    .btn-outline { background:transparent; color:white; border:1px solid rgba(255,255,255,0.6); padding:14px 36px; font-size:12px; letter-spacing:0.15em; text-transform:uppercase; font-family:'DM Sans',sans-serif; font-weight:400; text-decoration:none; cursor:pointer; transition:border-color 0.3s, background 0.3s; display:inline-flex; align-items:center; min-height:44px; }
+    .btn-outline:hover { border-color:white; background:rgba(255,255,255,0.08); }
+    .hero-dots { position:absolute; bottom:28px; left:50%; transform:translateX(-50%); display:flex; gap:8px; z-index:10; }
+    .hero-dot { width:6px; height:6px; border-radius:50%; background:rgba(255,255,255,0.4); border:none; cursor:pointer; transition:all 0.3s; padding:0; min-height:auto; }
+    .hero-dot.active { background:var(--gold-light); width:24px; border-radius:3px; }
+
+    /* VALUE PROPS */
+    .value-props { background:var(--charcoal); padding:20px 24px; }
+    .value-props-inner { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:repeat(4,1fr); }
+    .value-prop { text-align:center; padding:16px 12px; border-right:1px solid rgba(255,255,255,0.1); }
+    .value-prop:last-child { border-right:none; }
+    .value-prop-icon { font-size:18px; margin-bottom:5px; display:block; }
+    .value-prop-title { font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold-light); font-weight:500; margin-bottom:3px; }
+    .value-prop-desc { font-size:11px; color:rgba(255,255,255,0.45); }
+    @media (max-width:640px) { .value-props-inner { grid-template-columns:repeat(2,1fr); } .value-prop:nth-child(2){ border-right:none; } .value-prop:nth-child(3),.value-prop:nth-child(4){ border-top:1px solid rgba(255,255,255,0.1); } }
+
+    /* SECTIONS */
+    .section-header { text-align:center; max-width:600px; margin:0 auto 48px; }
+    .section-eyebrow { font-size:11px; letter-spacing:0.25em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
+    .section-title { font-family:'Cormorant Garamond',serif; font-size:clamp(32px,4vw,52px); font-weight:300; line-height:1.15; color:var(--charcoal); margin-bottom:14px; }
+    .section-title em { font-style:italic; color:var(--gold); }
+    .section-desc { font-size:14px; color:var(--muted); line-height:1.7; }
+
+    /* CATEGORIES */
+    .categories-section { padding:80px 24px; background:var(--warm-white); }
+    .categories-grid { max-width:1300px; margin:0 auto; display:grid; grid-template-columns:repeat(6,1fr); gap:16px; }
+    @media (max-width:1024px) { .categories-grid { grid-template-columns:repeat(3,1fr); } }
+    @media (max-width:640px) { .categories-grid { grid-template-columns:repeat(2,1fr); gap:12px; } }
+    .category-card { text-decoration:none; display:flex; flex-direction:column; align-items:center; gap:10px; }
+    .category-img-wrap { width:100%; aspect-ratio:1; overflow:hidden; border-radius:2px; background:var(--cream); }
+    .category-img-wrap img { width:100%; height:100%; object-fit:cover; transition:transform 0.5s ease; }
+    .category-card:hover .category-img-wrap img { transform:scale(1.07); }
+    .category-label { font-size:11px; letter-spacing:0.15em; text-transform:uppercase; color:var(--soft-black); font-weight:500; }
+
+    /* BRAND STORY */
+    .brand-story { background:var(--cream); padding:100px 24px; }
+    .brand-story-inner { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+    @media (max-width:768px) { .brand-story-inner { grid-template-columns:1fr; gap:48px; } }
+    .brand-story-img { position:relative; }
+    .brand-story-img img { width:100%; aspect-ratio:4/5; object-fit:cover; display:block; }
+    .brand-story-img::after { content:''; position:absolute; bottom:-16px; right:-16px; width:60%; height:60%; border:1px solid var(--gold); z-index:-1; }
+    .brand-story-text .section-eyebrow { text-align:left; }
+    .brand-story-text h2 { font-family:'Cormorant Garamond',serif; font-size:clamp(36px,4vw,56px); font-weight:300; line-height:1.2; color:var(--charcoal); margin-bottom:24px; }
+    .brand-story-text h2 em { font-style:italic; color:var(--gold); }
+    .brand-story-text p { font-size:15px; color:var(--muted); line-height:1.8; margin-bottom:16px; }
+    .brand-story-text .cta-link { display:inline-flex; align-items:center; gap:8px; font-size:12px; letter-spacing:0.15em; text-transform:uppercase; color:var(--charcoal); text-decoration:none; margin-top:12px; font-weight:500; border-bottom:1px solid var(--gold); padding-bottom:4px; transition:color 0.2s; }
+    .brand-story-text .cta-link:hover { color:var(--gold); }
+
+    /* PRODUCTS */
+    .products-section { padding:80px 24px; background:var(--warm-white); }
+    .products-grid { max-width:1300px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
+    @media (max-width:900px) { .products-grid { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:520px) { .products-grid { grid-template-columns:1fr 1fr; gap:16px; } }
+    .product-card { display:flex; flex-direction:column; gap:14px; cursor:pointer; }
+    .product-img-wrap { position:relative; overflow:hidden; background:var(--cream); aspect-ratio:3/4; }
+    .product-img-wrap img { width:100%; height:100%; object-fit:cover; transition:transform 0.6s ease; }
+    .product-card:hover .product-img-wrap img { transform:scale(1.04); }
+    .product-badge { position:absolute; top:12px; left:12px; background:var(--charcoal); color:var(--gold-light); font-size:10px; letter-spacing:0.1em; text-transform:uppercase; padding:4px 10px; font-weight:500; }
+    .product-wishlist { position:absolute; top:12px; right:12px; width:36px; height:36px; border-radius:50%; background:rgba(250,250,247,0.92); border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; opacity:0; transition:opacity 0.2s, transform 0.2s; }
+    .product-card:hover .product-wishlist { opacity:1; }
+    .product-wishlist:hover { transform:scale(1.1); }
+    .product-quick-add { position:absolute; bottom:0; left:0; right:0; background:rgba(26,26,24,0.88); color:white; border:none; padding:14px; font-size:11px; letter-spacing:0.15em; text-transform:uppercase; cursor:pointer; font-family:'DM Sans',sans-serif; font-weight:500; transform:translateY(100%); transition:transform 0.3s ease; }
+    .product-card:hover .product-quick-add { transform:translateY(0); }
+    .product-name { font-family:'Cormorant Garamond',serif; font-size:20px; font-weight:400; color:var(--charcoal); margin-bottom:4px; }
+    .product-colors { display:flex; gap:6px; margin-bottom:8px; }
+    .product-color-dot { width:12px; height:12px; border-radius:50%; border:1px solid var(--border); cursor:pointer; }
+    .product-price { font-size:16px; font-weight:500; color:var(--soft-black); }
+    .product-rating { display:flex; align-items:center; gap:6px; margin-top:5px; }
+    .stars { color:var(--gold); font-size:12px; }
+    .rating-count { font-size:11px; color:var(--muted); }
+    .view-all-wrap { text-align:center; margin-top:56px; }
+    .btn-dark { display:inline-flex; align-items:center; background:var(--charcoal); color:white; padding:15px 48px; font-size:12px; letter-spacing:0.18em; text-transform:uppercase; font-family:'DM Sans',sans-serif; font-weight:400; text-decoration:none; transition:background 0.3s; min-height:44px; }
+    .btn-dark:hover { background:#000; }
+
+    /* TRUST */
+    .trust-section { padding:80px 24px; background:var(--charcoal); }
+    .trust-inner { max-width:1100px; margin:0 auto; text-align:center; }
+    .trust-inner .section-eyebrow { color:var(--gold); }
+    .trust-inner h2 { font-family:'Cormorant Garamond',serif; font-size:clamp(32px,4vw,52px); font-weight:300; color:white; margin-bottom:56px; line-height:1.2; }
+    .reviews-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:56px; }
+    @media (max-width:768px) { .reviews-grid { grid-template-columns:1fr; gap:16px; } }
+    .review-card { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.08); padding:28px; text-align:left; }
+    .review-stars { color:var(--gold); font-size:14px; margin-bottom:12px; }
+    .review-text { font-size:17px; color:rgba(255,255,255,0.78); line-height:1.7; margin-bottom:16px; font-style:italic; font-family:'Cormorant Garamond',serif; }
+    .review-author { font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold-light); font-weight:500; }
+    .trust-badges { display:flex; justify-content:center; gap:48px; flex-wrap:wrap; }
+    .trust-badge { display:flex; flex-direction:column; align-items:center; gap:8px; }
+    .trust-badge-num { font-family:'Cormorant Garamond',serif; font-size:40px; font-weight:300; color:var(--gold-light); line-height:1; }
+    .trust-badge-label { font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:rgba(255,255,255,0.45); }
+
+    /* SOCIAL */
+    .social-section { padding:80px 24px; background:var(--cream); }
+    .social-grid { max-width:1300px; margin:0 auto; display:grid; grid-template-columns:repeat(5,1fr); gap:8px; }
+    @media (max-width:768px) { .social-grid { grid-template-columns:repeat(3,1fr); } }
+    @media (max-width:480px) { .social-grid { grid-template-columns:repeat(2,1fr); } }
+    .social-item { position:relative; overflow:hidden; aspect-ratio:1; cursor:pointer; }
+    .social-item img { width:100%; height:100%; object-fit:cover; transition:transform 0.5s ease; }
+    .social-item:hover img { transform:scale(1.06); }
+    .social-item-overlay { position:absolute; inset:0; background:rgba(26,26,24,0.5); display:flex; align-items:center; justify-content:center; opacity:0; transition:opacity 0.3s; }
+    .social-item:hover .social-item-overlay { opacity:1; }
+    .social-item-overlay svg { color:white; }
+
+    /* NEWSLETTER */
+    .newsletter-section { padding:80px 24px; background:var(--warm-white); text-align:center; }
+    .newsletter-inner { max-width:560px; margin:0 auto; }
+    .newsletter-inner h2 { font-family:'Cormorant Garamond',serif; font-size:clamp(32px,4vw,48px); font-weight:300; color:var(--charcoal); margin-bottom:12px; }
+    .newsletter-inner h2 em { font-style:italic; color:var(--gold); }
+    .newsletter-inner p { font-size:14px; color:var(--muted); margin-bottom:32px; line-height:1.6; }
+    .newsletter-form { display:flex; border:1px solid var(--border); overflow:hidden; }
+    .newsletter-form input { flex:1; padding:14px 20px; border:none; outline:none; font-family:'DM Sans',sans-serif; font-size:14px; background:white; color:var(--soft-black); min-height:44px; }
+    .newsletter-form input::placeholder { color:var(--muted); }
+    .newsletter-form button { background:var(--charcoal); color:white; border:none; padding:14px 28px; font-size:11px; letter-spacing:0.15em; text-transform:uppercase; font-family:'DM Sans',sans-serif; font-weight:500; cursor:pointer; transition:background 0.2s; white-space:nowrap; min-height:44px; }
+    .newsletter-form button:hover { background:#000; }
+    .newsletter-trust { font-size:11px; color:var(--muted); margin-top:12px; }
+
+    /* FOOTER */
+    footer { background:var(--charcoal); padding:72px 24px 36px; color:rgba(255,255,255,0.6); }
+    .footer-inner { max-width:1300px; margin:0 auto; }
+    .footer-top { display:grid; grid-template-columns:2fr 1fr 1fr 1fr 1fr; gap:48px; padding-bottom:56px; border-bottom:1px solid rgba(255,255,255,0.08); }
+    @media (max-width:900px) { .footer-top { grid-template-columns:1fr 1fr; gap:32px; } }
+    @media (max-width:480px) { .footer-top { grid-template-columns:1fr; } }
+    .footer-brand p { font-size:13px; line-height:1.7; margin-bottom:20px; max-width:280px; }
+    .footer-logo { font-family:'Cormorant Garamond',serif; font-size:20px; font-weight:600; letter-spacing:0.2em; color:white; text-decoration:none; text-transform:uppercase; display:block; margin-bottom:16px; }
+    .footer-logo span { color:var(--gold); }
+    .footer-social { display:flex; gap:10px; }
+    .footer-social a { width:36px; height:36px; border:1px solid rgba(255,255,255,0.2); border-radius:50%; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.6); text-decoration:none; transition:border-color 0.2s, color 0.2s; }
+    .footer-social a:hover { border-color:var(--gold); color:var(--gold-light); }
+    .footer-col h4 { font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:white; margin-bottom:20px; font-weight:500; }
+    .footer-col ul { list-style:none; display:flex; flex-direction:column; gap:10px; }
+    .footer-col a { font-size:13px; color:rgba(255,255,255,0.52); text-decoration:none; transition:color 0.2s; }
+    .footer-col a:hover { color:var(--gold-light); }
+    .footer-bottom { padding-top:28px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:12px; color:rgba(255,255,255,0.4); }
+    .footer-bottom-links { display:flex; gap:20px; }
+    .footer-bottom-links a { color:rgba(255,255,255,0.38); text-decoration:none; font-size:12px; transition:color 0.2s; }
+    .footer-bottom-links a:hover { color:rgba(255,255,255,0.7); }
+    .lang-switch { display:flex; align-items:center; gap:4px; margin-top:20px; }
+    .lang-switch button { background:transparent; border:none; color:rgba(255,255,255,0.4); cursor:pointer; font-size:11px; padding:2px 6px; font-family:'DM Sans',sans-serif; letter-spacing:0.08em; text-transform:uppercase; transition:color 0.2s; }
+    .lang-switch button.active, .lang-switch button:hover { color:var(--gold-light); }
+
+    /* WHATSAPP */
+    .whatsapp-btn { position:fixed; bottom:28px; right:28px; width:56px; height:56px; background:#25D366; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 20px rgba(37,211,102,0.4); z-index:200; text-decoration:none; transition:transform 0.2s, box-shadow 0.2s; animation:pulse 3s infinite; }
+    .whatsapp-btn:hover { transform:scale(1.08); }
+    @keyframes pulse { 0%,100%{box-shadow:0 4px 20px rgba(37,211,102,0.4)} 50%{box-shadow:0 4px 28px rgba(37,211,102,0.65)} }
+
+    /* MOBILE MENU */
+    .mobile-menu { position:fixed; inset:0; z-index:300; pointer-events:none; }
+    .mobile-menu-backdrop { position:absolute; inset:0; background:rgba(26,26,24,0); transition:background 0.3s; }
+    .mobile-menu.open .mobile-menu-backdrop { background:rgba(26,26,24,0.6); pointer-events:all; }
+    .mobile-menu-panel { position:absolute; top:0; left:0; width:300px; height:100%; background:white; transform:translateX(-100%); transition:transform 0.35s cubic-bezier(0.4,0,0.2,1); overflow-y:auto; padding:24px; pointer-events:all; }
+    .mobile-menu.open .mobile-menu-panel { transform:translateX(0); }
+    .mobile-menu-close { display:flex; justify-content:flex-end; margin-bottom:32px; }
+    .mobile-menu-close button { background:transparent; border:none; cursor:pointer; padding:8px; color:var(--soft-black); }
+    .mobile-nav-links { display:flex; flex-direction:column; border-top:1px solid var(--border); }
+    .mobile-nav-links a { padding:16px 0; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:var(--soft-black); text-decoration:none; border-bottom:1px solid var(--border); font-weight:400; }
+    .mobile-nav-links a.new { color:var(--red-accent); }
+
+    /* ANIMATIONS */
+    @keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+    .hero-content > * { animation:fadeUp 0.9s ease both; }
+    .hero-eyebrow{animation-delay:0.3s} .hero h1{animation-delay:0.5s} .hero-tagline{animation-delay:0.7s} .hero-ctas{animation-delay:0.9s}
+    .reveal { opacity:0; transform:translateY(28px); transition:opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+
+    /* SEARCH MODAL */
+    .search-modal { position:fixed; inset:0; z-index:400; background:rgba(26,26,24,0.85); display:flex; align-items:flex-start; justify-content:center; padding-top:120px; opacity:0; pointer-events:none; transition:opacity 0.2s; }
+    .search-modal.open { opacity:1; pointer-events:all; }
+    .search-modal-box { background:white; width:100%; max-width:620px; padding:8px 20px; display:flex; align-items:center; gap:12px; margin:0 24px; }
+    .search-modal-box input { flex:1; border:none; outline:none; font-family:'Cormorant Garamond',serif; font-size:24px; font-weight:300; color:var(--charcoal); padding:12px 0; background:transparent; }
+    .search-modal-box input::placeholder { color:var(--muted); }
+    .search-modal-box button { background:transparent; border:none; cursor:pointer; color:var(--muted); padding:8px; }
+
+    /* CART DRAWER */
+    .cart-drawer { position:fixed; inset:0; z-index:300; pointer-events:none; }
+    .cart-backdrop { position:absolute; inset:0; background:rgba(26,26,24,0); transition:background 0.3s; }
+    .cart-drawer.open .cart-backdrop { background:rgba(26,26,24,0.5); pointer-events:all; }
+    .cart-panel { position:absolute; top:0; right:0; width:380px; max-width:100vw; height:100%; background:white; transform:translateX(100%); transition:transform 0.35s cubic-bezier(0.4,0,0.2,1); overflow-y:auto; padding:28px 24px; pointer-events:all; display:flex; flex-direction:column; }
+    .cart-drawer.open .cart-panel { transform:translateX(0); }
+    .cart-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:28px; }
+    .cart-header h3 { font-family:'Cormorant Garamond',serif; font-size:24px; font-weight:400; color:var(--charcoal); }
+    .cart-header button { background:transparent; border:none; cursor:pointer; color:var(--muted); padding:8px; }
+    .cart-empty { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; color:var(--muted); text-align:center; }
+    .cart-empty svg { color:var(--border); }
+    .cart-empty p { font-size:14px; }
+    .cart-empty a { font-size:12px; letter-spacing:0.15em; text-transform:uppercase; color:var(--charcoal); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px; }
+  </style>
+</head>
+<body>
+
+<div class="announcement-bar">
+  ✦ Envío gratuito en pedidos +€60 &nbsp;·&nbsp; Devoluciones gratuitas 30 días &nbsp;·&nbsp;
+  <a href="/about">Conoce nuestra historia →</a>
+</div>
+
+<header>
+  <div class="header-inner">
+    <button class="header-actions mobile-menu-btn" onclick="openMobileMenu()" aria-label="Menú">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <a href="/" class="logo">EDNA <span>MODA</span></a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="/products/category/novedades" class="new">Nuevo</a>
+      <a href="/products/category/bolsos">Bolsos</a>
+      <a href="/products/category/bandoleras">Bandoleras</a>
+      <a href="/products/category/carteras">Carteras</a>
+      <a href="/products/category/accesorios">Accesorios</a>
+      <a href="/lookbook">Lookbook</a>
+      <a href="/products/outlet">Outlet</a>
+    </nav>
+    <div class="header-actions">
+      <button onclick="openSearch()" aria-label="Buscar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      </button>
+      <a href="/wishlist" aria-label="Favoritos">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+      </a>
+      <button onclick="openCart()" aria-label="Carrito">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge" id="cart-count" style="display:none">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" aria-label="Banner principal">
+  <div class="hero-slides" id="hero-slides">
+    <div class="hero-slide active">
+      <img src="https://res.cloudinary.com/ednamoda/image/upload/q_90/f_auto/v1774679114/ElartedeldelTrenzado_h4vwoo.png" alt="El Arte del Trenzado — Edna Moda" fetchpriority="high"/>
+    </div>
+    <div class="hero-slide">
+      <img src="https://res.cloudinary.com/ednamoda/image/upload/q_90/f_auto/v1776242244/elegant-beige-bag_xfcaoo.png" alt="Elegancia beige" loading="lazy"/>
+    </div>
+    <div class="hero-slide">
+      <img src="https://res.cloudinary.com/ednamoda/image/upload/q_90/f_auto/v1776242244/chic-elegance-soft-lighting_assix5.png" alt="Chic Elegance" loading="lazy"/>
+    </div>
+    <div class="hero-slide">
+      <img src="https://res.cloudinary.com/ednamoda/image/upload/q_90/f_auto/v1776242244/trenzado_aeog2q.jpg" alt="Trenzado artesanal" loading="lazy"/>
+    </div>
+    <div class="hero-slide">
+      <img src="https://res.cloudinary.com/ednamoda/image/upload/q_90/f_auto/v1776613606/cartera-festival_gpbogs_gcdqrg.jpg" alt="Cartera Festival" loading="lazy"/>
+    </div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Colección 2025 · Diseño Artesanal</p>
+    <h1>Lleva tu <em>historia</em><br>con elegancia</h1>
+    <p class="hero-tagline">Bolsos y accesorios de diseño que fusionan artesanía con el carácter de la mujer contemporánea.</p>
+    <div class="hero-ctas">
+      <a href="/products/category/novedades" class="btn-primary">Ver Novedades</a>
+      <a href="/lookbook" class="btn-outline">Lookbook</a>
+    </div>
+  </div>
+  <div class="hero-dots">
+    <button class="hero-dot active" onclick="goToSlide(0)" aria-label="Slide 1"></button>
+    <button class="hero-dot" onclick="goToSlide(1)" aria-label="Slide 2"></button>
+    <button class="hero-dot" onclick="goToSlide(2)" aria-label="Slide 3"></button>
+    <button class="hero-dot" onclick="goToSlide(3)" aria-label="Slide 4"></button>
+    <button class="hero-dot" onclick="goToSlide(4)" aria-label="Slide 5"></button>
+  </div>
+</section>
+
+<!-- VALUE PROPS -->
+<div class="value-props">
+  <div class="value-props-inner">
+    <div class="value-prop">
+      <span class="value-prop-icon">✦</span>
+      <div class="value-prop-title">Diseño Artesanal</div>
+      <div class="value-prop-desc">Piezas únicas, detalle a detalle</div>
+    </div>
+    <div class="value-prop">
+      <span class="value-prop-icon">◎</span>
+      <div class="value-prop-title">Envío Gratis +€60</div>
+      <div class="value-prop-desc">Entrega en 24–48h España</div>
+    </div>
+    <div class="value-prop">
+      <span class="value-prop-icon">◈</span>
+      <div class="value-prop-title">Devolución Fácil</div>
+      <div class="value-prop-desc">30 días sin preguntas</div>
+    </div>
+    <div class="value-prop">
+      <span class="value-prop-icon">★</span>
+      <div class="value-prop-title">4.9/5 Valoración</div>
+      <div class="value-prop-desc">+500 clientas satisfechas</div>
+    </div>
+  </div>
+</div>
+
+<!-- CATEGORÍAS -->
+<section class="categories-section reveal">
+  <div class="section-header">
+    <p class="section-eyebrow">Explora</p>
+    <h2 class="section-title">Encuentra tu <em>pieza</em></h2>
+  </div>
+  <div class="categories-grid">
+    <a href="/products/category/bolsos" class="category-card">
+      <div class="category-img-wrap"><img src="https://res.cloudinary.com/ednamoda/image/upload/v1775054655/C_bolsosv4_pdxozn.jpg" alt="Bolsos" loading="lazy"/></div>
+      <span class="category-label">Bolsos</span>
+    </a>
+    <a href="/products/category/bandoleras" class="category-card">
+      <div class="category-img-wrap"><img src="https://res.cloudinary.com/ednamoda/image/upload/v1775056920/C_bandolerav2_vyfcl6.jpg" alt="Bandoleras" loading="lazy"/></div>
+      <span class="category-label">Bandoleras</span>
+    </a>
+    <a href="/products/category/carteras" class="category-card">
+      <div class="category-img-wrap"><img src="https://res.cloudinary.com/ednamoda/image/upload/v1775053726/C_carterasv2_k9vvja.jpg" alt="Carteras" loading="lazy"/></div>
+      <span class="category-label">Carteras</span>
+    </a>
+    <a href="/products/category/novedades" class="category-card">
+      <div class="category-img-wrap"><img src="https://res.cloudinary.com/ednamoda/image/upload/v1775057715/C_novedadesv3_wwawyv.jpg" alt="Novedades" loading="lazy"/></div>
+      <span class="category-label">Novedades</span>
+    </a>
+    <a href="/products/category/accesorios" class="category-card">
+      <div class="category-img-wrap"><img src="https://res.cloudinary.com/ednamoda/image/upload/v1775070978/C_accesoriosv2_uthogt.jpg" alt="Accesorios" loading="lazy"/></div>
+      <span class="category-label">Accesorios</span>
+    </a>
+    <a href="/products/outlet" class="category-card">
+      <div class="category-img-wrap"><img src="https://res.cloudinary.com/ednamoda/image/upload/v1775046018/Black_floral_xc0a8j.jpg" alt="Lookbook" loading="lazy"/></div>
+      <span class="category-label">Lookbook</span>
+    </a>
+  </div>
+</section>
+
+<!-- BRAND STORY -->
+<section class="brand-story">
+  <div class="brand-story-inner">
+    <div class="brand-story-img reveal">
+      <img src="https://res.cloudinary.com/ednamoda/image/upload/q_90/f_auto/v1776242244/chic-elegance-soft-lighting_assix5.png" alt="La artesanía de Edna Moda" loading="lazy"/>
+    </div>
+    <div class="brand-story-text reveal">
+      <p class="section-eyebrow">Nuestra Historia</p>
+      <h2>Bolsos que <em>cuentan</em><br>algo sobre ti</h2>
+      <p>Cada pieza nace de la convicción de que un bolso no es solo un accesorio: es una declaración. Diseñamos con materiales cuidadosamente seleccionados para mujeres que no eligen entre estilo y substancia.</p>
+      <p>Desde patrones entrelazados hasta acabados minimalistas, cada colección es un diálogo entre la artesanía tradicional y la sensibilidad contemporánea.</p>
+      <a href="/about" class="cta-link">
+        Conoce nuestra historia
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- LO MÁS VENDIDO -->
+<section class="products-section reveal">
+  <div class="section-header">
+    <p class="section-eyebrow">Best Sellers</p>
+    <h2 class="section-title">Lo más <em>amado</em></h2>
+    <p class="section-desc">Piezas que nuestras clientas eligen una y otra vez.</p>
+  </div>
+  <div class="products-grid">
+
+    <article class="product-card">
+      <div class="product-img-wrap">
+        <span class="product-badge">Nuevo</span>
+        <button class="product-wishlist" aria-label="Favoritos">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        </button>
+        <img src="https://res.cloudinary.com/ednamoda/image/upload/v1773326219/productos/gs5lln3izndx3buxagzl.jpg" alt="Bolso Sol" loading="lazy"/>
+        <button class="product-quick-add">Añadir al carrito</button>
+      </div>
+      <div>
+        <h3 class="product-name">Bolso Sol</h3>
+        <div class="product-colors">
+          <div class="product-color-dot" style="background:#E8D5B7" title="Beige"></div>
+          <div class="product-color-dot" style="background:#1A1A18" title="Negro"></div>
+          <div class="product-color-dot" style="background:#8B5E3C" title="Marrón"></div>
+        </div>
+        <div class="product-price">€49,90</div>
+        <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(47 reseñas)</span></div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img-wrap">
+        <button class="product-wishlist" aria-label="Favoritos">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        </button>
+        <img src="https://res.cloudinary.com/ednamoda/image/upload/v1775223285/B_acuario_blk_upy1jq.jpg" alt="Bandolera Acuario Negro" loading="lazy"/>
+        <button class="product-quick-add">Añadir al carrito</button>
+      </div>
+      <div>
+        <h3 class="product-name">Bandolera Acuario</h3>
+        <div class="product-colors">
+          <div class="product-color-dot" style="background:#1A1A18" title="Negro"></div>
+        </div>
+        <div class="product-price">€45,40</div>
+        <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(32 reseñas)</span></div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img-wrap">
+        <span class="product-badge" style="background:var(--muted)">Últimas unidades</span>
+        <button class="product-wishlist" aria-label="Favoritos">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        </button>
+        <img src="https://res.cloudinary.com/ednamoda/image/upload/v1776494256/Acuario_Khaki-4x_c28vpn.jpg" alt="Bandolera Acuario Khaki" loading="lazy"/>
+        <button class="product-quick-add" style="opacity:0.6;cursor:not-allowed">Agotado</button>
+      </div>
+      <div>
+        <h3 class="product-name">Bandolera Acuario <span style="font-size:14px;font-weight:300;color:var(--muted)">Khaki</span></h3>
+        <div class="product-colors">
+          <div class="product-color-dot" style="background:#9B8B6E" title="Khaki"></div>
+        </div>
+        <div class="product-price" style="color:var(--muted)">€45,40 · <span style="font-size:12px">Agotado</span></div>
+        <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(28 reseñas)</span></div>
+      </div>
+    </article>
+
+  </div>
+  <div class="view-all-wrap">
+    <a href="/products" class="btn-dark">Ver Todo el Catálogo</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="trust-section reveal">
+  <div class="trust-inner">
+    <p class="section-eyebrow">Reseñas Verificadas</p>
+    <h2>Lo que dicen<br>nuestras clientas</h2>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Recibí el Bolso Sol en beige y es exactamente como se muestra. La calidad del acabado es impresionante para el precio. Ya he recibido tres comentarios en el trabajo."</p>
+        <div class="review-author">— María G., Madrid · Compra verificada</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"La bandolera Acuario es mi bolso favorito del año. Cabe todo lo que necesito y los detalles dorados son realmente especiales. Envío rapidísimo."</p>
+        <div class="review-author">— Laura P., Barcelona · Compra verificada</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"Muy buena relación calidad-precio. El trenzado es precioso y resistente. El empaquetado también es muy cuidado, perfecto para regalar."</p>
+        <div class="review-author">— Cristina M., Valencia · Compra verificada</div>
+      </div>
+    </div>
+    <div class="trust-badges">
+      <div class="trust-badge"><span class="trust-badge-num">4.9</span><span class="trust-badge-label">Valoración media</span></div>
+      <div class="trust-badge"><span class="trust-badge-num">500+</span><span class="trust-badge-label">Clientas felices</span></div>
+      <div class="trust-badge"><span class="trust-badge-num">98%</span><span class="trust-badge-label">Recomendarían</span></div>
+      <div class="trust-badge"><span class="trust-badge-num">48h</span><span class="trust-badge-label">Entrega media</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="social-section reveal">
+  <div class="section-header">
+    <p class="section-eyebrow">@ednamoda</p>
+    <h2 class="section-title">Síguenos en <em>Instagram</em></h2>
+    <p class="section-desc">Comparte tu look con #EdnaModa y aparece en nuestra galería</p>
+  </div>
+  <div class="social-grid">
+    <div class="social-item"><img src="https://res.cloudinary.com/ednamoda/image/upload/q_80/f_auto/v1776242244/elegant-beige-bag_xfcaoo.png" alt="IG" loading="lazy"/><div class="social-item-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    <div class="social-item"><img src="https://res.cloudinary.com/ednamoda/image/upload/q_80/f_auto/v1774679114/ElartedeldelTrenzado_h4vwoo.png" alt="IG" loading="lazy"/><div class="social-item-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    <div class="social-item"><img src="https://res.cloudinary.com/ednamoda/image/upload/q_80/f_auto/v1776242244/trenzado_aeog2q.jpg" alt="IG" loading="lazy"/><div class="social-item-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    <div class="social-item"><img src="https://res.cloudinary.com/ednamoda/image/upload/q_80/f_auto/v1776613606/cartera-festival_gpbogs_gcdqrg.jpg" alt="IG" loading="lazy"/><div class="social-item-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    <div class="social-item"><img src="https://res.cloudinary.com/ednamoda/image/upload/q_80/f_auto/v1776242244/chic-elegance-soft-lighting_assix5.png" alt="IG" loading="lazy"/><div class="social-item-overlay"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  </div>
+</section>
+
+<!-- ═══ VISOR 3D ═══ -->
+<section class="viewer3d-section" id="visor3d">
+  <div class="viewer3d-inner">
+    <div class="viewer3d-header reveal">
+      <p class="section-eyebrow" style="color:var(--gold)">Tecnología Exclusiva</p>
+      <h2 class="section-title" style="color:white;">Diseña tu <em>bolso ideal</em><br>en tiempo real</h2>
+      <p class="section-desc" style="color:rgba(255,255,255,0.55); max-width:520px; margin:0 auto 0;">
+        Gira, personaliza colores y materiales. Cada bolso, cada ángulo — antes de que llegue a tus manos.
+        <br><span style="font-size:12px;color:var(--gold);letter-spacing:0.1em;text-transform:uppercase;margin-top:8px;display:block;">✦ Próximamente: configurador a medida con envío a producción</span>
+      </p>
+    </div>
+
+    <div class="viewer3d-layout">
+      <!-- Canvas 3D -->
+      <div class="viewer3d-canvas-wrap">
+        <canvas id="bag3d" aria-label="Visualización 3D interactiva del bolso"></canvas>
+        <div class="viewer3d-hint" id="hint3d">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"/></svg>
+          Arrastra para rotar · Scroll para zoom
+        </div>
+        <div class="viewer3d-badge">BETA 3D</div>
+      </div>
+
+      <!-- Controls Panel -->
+      <div class="viewer3d-controls reveal">
+        <div class="ctrl-group">
+          <p class="ctrl-label">Modelo</p>
+          <div class="ctrl-model-tabs">
+            <button class="model-tab active" onclick="switchModel('tote')" id="tab-tote">
+              <span class="model-tab-icon">👜</span>
+              <span>Tote</span>
+            </button>
+            <button class="model-tab" onclick="switchModel('bandolera')" id="tab-bandolera">
+              <span class="model-tab-icon">👛</span>
+              <span>Bandolera</span>
+            </button>
+            <button class="model-tab" onclick="switchModel('clutch')" id="tab-clutch">
+              <span class="model-tab-icon">💼</span>
+              <span>Clutch</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="ctrl-group">
+          <p class="ctrl-label">Color del cuerpo</p>
+          <div class="ctrl-swatches" id="body-colors">
+            <button class="swatch active" data-target="body" data-color="#C4A96D" style="background:#C4A96D" title="Camel" onclick="setBodyColor('#C4A96D',this)"></button>
+            <button class="swatch" data-target="body" data-color="#1A1A18" style="background:#1A1A18" title="Negro" onclick="setBodyColor('#1A1A18',this)"></button>
+            <button class="swatch" data-target="body" data-color="#8B5E3C" style="background:#8B5E3C" title="Chocolate" onclick="setBodyColor('#8B5E3C',this)"></button>
+            <button class="swatch" data-target="body" data-color="#E8D5B7" style="background:#E8D5B7;border:1px solid #ccc" title="Beige" onclick="setBodyColor('#E8D5B7',this)"></button>
+            <button class="swatch" data-target="body" data-color="#6B4F4F" style="background:#6B4F4F" title="Burdeos" onclick="setBodyColor('#6B4F4F',this)"></button>
+            <button class="swatch" data-target="body" data-color="#4A6741" style="background:#4A6741" title="Verde Oliva" onclick="setBodyColor('#4A6741',this)"></button>
+          </div>
+        </div>
+
+        <div class="ctrl-group">
+          <p class="ctrl-label">Herrajes</p>
+          <div class="ctrl-swatches">
+            <button class="swatch active" onclick="setMetalColor('#C4A96D','gold',this)" style="background:linear-gradient(135deg,#E8C96D,#A87B2A)" title="Dorado"></button>
+            <button class="swatch" onclick="setMetalColor('#B0B0B0','silver',this)" style="background:linear-gradient(135deg,#D8D8D8,#888)" title="Plateado"></button>
+            <button class="swatch" onclick="setMetalColor('#2C1810','dark',this)" style="background:#2C1810" title="Negro mate"></button>
+            <button class="swatch" onclick="setMetalColor('#B87333','copper',this)" style="background:linear-gradient(135deg,#D4855A,#8B4513)" title="Cobre"></button>
+          </div>
+        </div>
+
+        <div class="ctrl-group">
+          <p class="ctrl-label">Material</p>
+          <div class="ctrl-material-tabs">
+            <button class="mat-tab active" onclick="setMaterial('smooth',this)">Liso</button>
+            <button class="mat-tab" onclick="setMaterial('trenzado',this)">Trenzado</button>
+            <button class="mat-tab" onclick="setMaterial('grained',this)">Granulado</button>
+          </div>
+        </div>
+
+        <div class="ctrl-group">
+          <p class="ctrl-label">Correa</p>
+          <div class="ctrl-strap-row">
+            <label class="strap-toggle">
+              <input type="checkbox" id="strap-toggle" onchange="toggleStrap(this.checked)" checked/>
+              <span class="toggle-track"><span class="toggle-thumb"></span></span>
+              <span>Visible</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="ctrl-summary">
+          <div class="summary-line">
+            <span>Modelo:</span><span id="sum-model">Tote Sol</span>
+          </div>
+          <div class="summary-line">
+            <span>Color:</span><span id="sum-color">Camel</span>
+          </div>
+          <div class="summary-line">
+            <span>Material:</span><span id="sum-material">Liso</span>
+          </div>
+          <div class="summary-line summary-price">
+            <span>Precio estimado:</span><span id="sum-price">€49,90</span>
+          </div>
+        </div>
+
+        <div class="ctrl-ctas">
+          <button class="btn-primary" style="width:100%;justify-content:center;" onclick="addToWishlist3D()">
+            ♡ Guardar en favoritos
+          </button>
+          <a href="/products" class="btn-dark" style="width:100%;justify-content:center;display:flex;">
+            Ver colección completa →
+          </a>
+        </div>
+
+        <p class="ctrl-disclaimer">
+          ✦ El configurador 3D completo — con diseño a medida y envío a producción — estará disponible próximamente.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 3D STYLES ─── -->
+<style>
+  .viewer3d-section {
+    background: var(--charcoal);
+    padding: 100px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .viewer3d-section::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -200px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(196,169,109,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .viewer3d-inner {
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  .viewer3d-header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .viewer3d-layout {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 48px;
+    align-items: start;
+  }
+
+  @media (max-width: 1024px) {
+    .viewer3d-layout { grid-template-columns: 1fr; }
+  }
+
+  .viewer3d-canvas-wrap {
+    position: relative;
+    background: radial-gradient(ellipse at center, rgba(196,169,109,0.07) 0%, rgba(26,26,24,0.5) 100%);
+    border: 1px solid rgba(196,169,109,0.15);
+    border-radius: 4px;
+    overflow: hidden;
+    aspect-ratio: 16/10;
+    min-height: 420px;
+  }
+
+  #bag3d {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: grab;
+  }
+
+  #bag3d:active { cursor: grabbing; }
+
+  .viewer3d-hint {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.4);
+    background: rgba(26,26,24,0.7);
+    padding: 8px 16px;
+    border-radius: 20px;
+    backdrop-filter: blur(8px);
+    white-space: nowrap;
+    transition: opacity 0.5s;
+  }
+
+  .viewer3d-badge {
+    position: absolute;
+    top: 16px; right: 16px;
+    background: var(--gold);
+    color: white;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    font-weight: 600;
+    padding: 4px 10px;
+  }
+
+  /* Controls */
+  .viewer3d-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .ctrl-group { }
+
+  .ctrl-label {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.45);
+    margin-bottom: 10px;
+    font-weight: 500;
+  }
+
+  .ctrl-model-tabs {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 8px;
+  }
+
+  .model-tab {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.6);
+    padding: 10px 8px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    font-family: 'DM Sans', sans-serif;
+    transition: all 0.2s;
+    min-height: 44px;
+  }
+
+  .model-tab.active {
+    background: rgba(196,169,109,0.15);
+    border-color: var(--gold);
+    color: var(--gold-light);
+  }
+
+  .model-tab:hover:not(.active) {
+    border-color: rgba(196,169,109,0.3);
+    color: rgba(255,255,255,0.85);
+  }
+
+  .model-tab-icon { font-size: 18px; }
+
+  .ctrl-swatches {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .swatch {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s;
+    min-height: auto;
+    padding: 0;
+  }
+
+  .swatch:hover { transform: scale(1.15); }
+  .swatch.active { border-color: white; transform: scale(1.1); }
+
+  .ctrl-material-tabs {
+    display: flex;
+    gap: 8px;
+  }
+
+  .mat-tab {
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.6);
+    padding: 8px 4px;
+    font-size: 11px;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    transition: all 0.2s;
+    min-height: 36px;
+    letter-spacing: 0.05em;
+  }
+
+  .mat-tab.active {
+    background: rgba(196,169,109,0.15);
+    border-color: var(--gold);
+    color: var(--gold-light);
+  }
+
+  .ctrl-strap-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .strap-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+  }
+
+  .strap-toggle input { display: none; }
+
+  .toggle-track {
+    width: 40px; height: 22px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 11px;
+    position: relative;
+    transition: background 0.3s;
+  }
+
+  .strap-toggle input:checked + .toggle-track { background: var(--gold); }
+
+  .toggle-thumb {
+    position: absolute;
+    top: 3px; left: 3px;
+    width: 16px; height: 16px;
+    background: white;
+    border-radius: 50%;
+    transition: left 0.3s;
+  }
+
+  .strap-toggle input:checked + .toggle-track .toggle-thumb { left: 21px; }
+
+  .ctrl-summary {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.07);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .summary-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .summary-line span:last-child { color: rgba(255,255,255,0.85); font-weight: 500; }
+
+  .summary-price {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 8px;
+    margin-top: 4px;
+  }
+
+  .summary-price span:last-child {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    color: var(--gold-light);
+  }
+
+  .ctrl-ctas { display: flex; flex-direction: column; gap: 10px; }
+
+  .ctrl-disclaimer {
+    font-size: 11px;
+    color: rgba(255,255,255,0.3);
+    line-height: 1.6;
+    text-align: center;
+  }
+</style>
+
+<!-- ─── THREE.JS 3D ENGINE ─── -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function() {
+  // ── State ──
+  const state = {
+    model: 'tote',
+    bodyColor: '#C4A96D',
+    metalColor: '#C4A96D',
+    metalName: 'gold',
+    material: 'smooth',
+    strapVisible: true,
+    rotating: true,
+  };
+
+  const modelMeta = {
+    tote:      { name:'Tote Sol',        price:'€49,90',  basePrice:49.90 },
+    bandolera: { name:'Bandolera Acuario', price:'€45,40', basePrice:45.40 },
+    clutch:    { name:'Clutch Noir',      price:'€38,90',  basePrice:38.90 },
+  };
+
+  const materialMeta = { smooth:'Liso', trenzado:'Trenzado', grained:'Granulado' };
+  const colorNames = { '#C4A96D':'Camel','#1A1A18':'Negro','#8B5E3C':'Chocolate','#E8D5B7':'Beige','#6B4F4F':'Burdeos','#4A6741':'Verde Oliva' };
+
+  // ── Scene setup ──
+  const canvas = document.getElementById('bag3d');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.2;
+
+  const scene = new THREE.Scene();
+
+  const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
+  camera.position.set(0, 0.8, 3.2);
+
+  // Lights
+  const ambient = new THREE.AmbientLight(0xfff8f0, 0.6);
+  scene.add(ambient);
+
+  const keyLight = new THREE.DirectionalLight(0xfff5e0, 1.8);
+  keyLight.position.set(3, 5, 4);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.set(1024,1024);
+  scene.add(keyLight);
+
+  const fillLight = new THREE.DirectionalLight(0xd4bb85, 0.5);
+  fillLight.position.set(-4, 2, -2);
+  scene.add(fillLight);
+
+  const rimLight = new THREE.DirectionalLight(0xffffff, 0.4);
+  rimLight.position.set(0, -3, -5);
+  scene.add(rimLight);
+
+  // Ground shadow plane
+  const shadowGeo = new THREE.PlaneGeometry(6, 6);
+  const shadowMat = new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.18 });
+  const shadowPlane = new THREE.Mesh(shadowGeo, shadowMat);
+  shadowPlane.rotation.x = -Math.PI/2;
+  shadowPlane.position.y = -1.05;
+  scene.add(shadowPlane);
+
+  // ── Materials ──
+  function makeMat(hex, roughness=0.55, metalness=0.05) {
+    return new THREE.MeshStandardMaterial({
+      color: new THREE.Color(hex),
+      roughness, metalness,
+    });
+  }
+
+  function makeMetalMat(hex) {
+    return new THREE.MeshStandardMaterial({
+      color: new THREE.Color(hex),
+      roughness: 0.18, metalness: 0.92,
+    });
+  }
+
+  // ── Bag meshes ──
+  let bagGroup = new THREE.Group();
+  scene.add(bagGroup);
+
+  function buildTote() {
+    const g = new THREE.Group();
+    const bodyMat = makeMat(state.bodyColor, getRoughness());
+    const metalMat = makeMetalMat(state.metalColor);
+    const innerMat = makeMat(state.bodyColor, 0.9, 0.0);
+
+    // Main body — rounded box
+    const body = new THREE.Mesh(
+      new THREE.BoxGeometry(1.6, 1.4, 0.55, 8, 8, 4),
+      bodyMat
+    );
+    body.castShadow = true;
+    g.add(body);
+
+    // Top flap
+    const flap = new THREE.Mesh(
+      new THREE.BoxGeometry(1.6, 0.22, 0.56),
+      bodyMat
+    );
+    flap.position.y = 0.81;
+    g.add(flap);
+
+    // Front pocket seam
+    const pocketGeo = new THREE.BoxGeometry(1.1, 0.8, 0.01);
+    const pocketMesh = new THREE.Mesh(pocketGeo, makeMat(blendHex(state.bodyColor, -15), getRoughness()));
+    pocketMesh.position.set(0, -0.15, 0.28);
+    g.add(pocketMesh);
+
+    // Clasp
+    const clasp = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.08, 16), metalMat);
+    clasp.rotation.z = Math.PI/2;
+    clasp.position.set(0, 0.72, 0.29);
+    g.add(clasp);
+
+    // Handles
+    if (state.strapVisible) {
+      const curveMat = makeMat(blendHex(state.bodyColor, -20), getRoughness());
+      [-0.42, 0.42].forEach(x => {
+        const handleGeo = new THREE.TorusGeometry(0.22, 0.04, 12, 24, Math.PI);
+        const handle = new THREE.Mesh(handleGeo, curveMat);
+        handle.rotation.z = Math.PI;
+        handle.position.set(x, 1.18, 0);
+        g.add(handle);
+
+        // Handle ring
+        const ring = new THREE.Mesh(new THREE.TorusGeometry(0.055, 0.018, 8, 16), metalMat);
+        ring.position.set(x, 0.97, 0);
+        g.add(ring);
+      });
+    }
+
+    // Bottom studs
+    [[-0.65,-0.71],[-0.65,-0.71],[0.65,-0.71],[0.65,-0.71]].forEach(([x,y],i)=>{
+      const stud = new THREE.Mesh(new THREE.SphereGeometry(0.04,8,8), metalMat);
+      stud.position.set(x, y, 0.28 * (i%2===0?1:-1));
+      g.add(stud);
+    });
+
+    return g;
+  }
+
+  function buildBandolera() {
+    const g = new THREE.Group();
+    const bodyMat = makeMat(state.bodyColor, getRoughness());
+    const metalMat = makeMetalMat(state.metalColor);
+
+    // Body – compact bucket shape
+    const body = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.55, 0.42, 1.1, 32),
+      bodyMat
+    );
+    body.castShadow = true;
+    g.add(body);
+
+    // Top ring
+    const ring = new THREE.Mesh(
+      new THREE.TorusGeometry(0.55, 0.03, 8, 32),
+      metalMat
+    );
+    ring.position.y = 0.56;
+    g.add(ring);
+
+    // Drawstring effect
+    for (let i=0; i<8; i++) {
+      const angle = (i/8)*Math.PI*2;
+      const cord = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.01, 0.01, 0.15, 6),
+        makeMat(blendHex(state.bodyColor,-25))
+      );
+      cord.position.set(Math.cos(angle)*0.48, 0.48, Math.sin(angle)*0.48);
+      cord.rotation.z = Math.cos(angle)*0.3;
+      cord.rotation.x = Math.sin(angle)*0.3;
+      g.add(cord);
+    }
+
+    // Eyelets (grommet detail)
+    for (let i=0; i<6; i++) {
+      const angle = (i/6)*Math.PI*2;
+      const eyelet = new THREE.Mesh(
+        new THREE.TorusGeometry(0.025, 0.01, 6, 12),
+        metalMat
+      );
+      eyelet.position.set(Math.cos(angle)*0.52, 0.4, Math.sin(angle)*0.52);
+      eyelet.lookAt(0, 0.4, 0);
+      g.add(eyelet);
+    }
+
+    // Strap
+    if (state.strapVisible) {
+      const strapMat = makeMat(blendHex(state.bodyColor,-20), getRoughness());
+      const strap = new THREE.Mesh(
+        new THREE.BoxGeometry(0.04, 2.2, 0.012),
+        strapMat
+      );
+      strap.position.set(0.56, 0.3, 0);
+      strap.rotation.z = -0.25;
+      g.add(strap);
+
+      // Strap hardware
+      const hw = new THREE.Mesh(new THREE.BoxGeometry(0.07,0.07,0.03), metalMat);
+      hw.position.set(0.56, 0.56, 0);
+      g.add(hw);
+    }
+
+    g.position.y = -0.1;
+    return g;
+  }
+
+  function buildClutch() {
+    const g = new THREE.Group();
+    const bodyMat = makeMat(state.bodyColor, getRoughness());
+    const metalMat = makeMetalMat(state.metalColor);
+
+    // Body — slim envelope
+    const body = new THREE.Mesh(
+      new THREE.BoxGeometry(2.0, 1.0, 0.22),
+      bodyMat
+    );
+    body.castShadow = true;
+    g.add(body);
+
+    // Flap — angled
+    const flap = new THREE.Mesh(
+      new THREE.BoxGeometry(2.0, 0.52, 0.22),
+      makeMat(blendHex(state.bodyColor,-10), getRoughness())
+    );
+    flap.position.y = 0.76;
+    flap.rotation.x = 0.18;
+    g.add(flap);
+
+    // Flap crease line
+    const crease = new THREE.Mesh(
+      new THREE.BoxGeometry(2.01, 0.015, 0.01),
+      makeMetalMat('#666666')
+    );
+    crease.position.set(0, 0.5, 0.115);
+    g.add(crease);
+
+    // Clasp bar
+    const claspBar = new THREE.Mesh(new THREE.BoxGeometry(0.32,0.06,0.04), metalMat);
+    claspBar.position.set(0, 0.38, 0.13);
+    g.add(claspBar);
+
+    const claspDot = new THREE.Mesh(new THREE.SphereGeometry(0.04,12,12), metalMat);
+    claspDot.position.set(0, 0.38, 0.16);
+    g.add(claspDot);
+
+    // Corner details
+    [[-0.88,-0.42],[0.88,-0.42],[-0.88,0.42],[0.88,0.42]].forEach(([x,y])=>{
+      const c = new THREE.Mesh(new THREE.BoxGeometry(0.07,0.07,0.025), metalMat);
+      c.position.set(x, y, 0.12);
+      g.add(c);
+    });
+
+    // Chain strap
+    if (state.strapVisible) {
+      for (let i=0; i<18; i++) {
+        const link = new THREE.Mesh(
+          new THREE.TorusGeometry(0.045, 0.012, 6, 10),
+          metalMat
+        );
+        link.position.set(0.9 + i*0.1 - 0.9, 0.6 + i*0.05, 0);
+        link.rotation.z = i%2 ? 0 : Math.PI/2;
+        if (i < 18) g.add(link);
+      }
+    }
+
+    g.position.y = -0.05;
+    return g;
+  }
+
+  function getRoughness() {
+    if (state.material === 'smooth') return 0.45;
+    if (state.material === 'trenzado') return 0.72;
+    return 0.65;
+  }
+
+  function blendHex(hex, amount) {
+    const c = new THREE.Color(hex);
+    const f = amount / 255;
+    c.r = Math.max(0, Math.min(1, c.r + f));
+    c.g = Math.max(0, Math.min(1, c.g + f));
+    c.b = Math.max(0, Math.min(1, c.b + f));
+    return '#' + c.getHexString();
+  }
+
+  function rebuildBag() {
+    bagGroup.remove(...bagGroup.children);
+    if (state.model === 'tote') bagGroup.add(buildTote());
+    else if (state.model === 'bandolera') bagGroup.add(buildBandolera());
+    else bagGroup.add(buildClutch());
+    updateSummary();
+  }
+
+  function updateSummary() {
+    const m = modelMeta[state.model];
+    document.getElementById('sum-model').textContent = m.name;
+    document.getElementById('sum-color').textContent = colorNames[state.bodyColor] || 'Custom';
+    document.getElementById('sum-material').textContent = materialMeta[state.material];
+    const extra = state.material === 'trenzado' ? 5 : state.material === 'grained' ? 3 : 0;
+    document.getElementById('sum-price').textContent = '€' + (m.basePrice + extra).toFixed(2).replace('.',',');
+  }
+
+  // ── Global control functions ──
+  window.switchModel = function(model) {
+    state.model = model;
+    document.querySelectorAll('.model-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('tab-'+model).classList.add('active');
+    rebuildBag();
+  };
+
+  window.setBodyColor = function(hex, btn) {
+    state.bodyColor = hex;
+    document.querySelectorAll('#body-colors .swatch').forEach(s => s.classList.remove('active'));
+    btn.classList.add('active');
+    rebuildBag();
+  };
+
+  window.setMetalColor = function(hex, name, btn) {
+    state.metalColor = hex;
+    state.metalName = name;
+    btn.closest('.ctrl-swatches').querySelectorAll('.swatch').forEach(s => s.classList.remove('active'));
+    btn.classList.add('active');
+    rebuildBag();
+  };
+
+  window.setMaterial = function(mat, btn) {
+    state.material = mat;
+    document.querySelectorAll('.mat-tab').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+    rebuildBag();
+  };
+
+  window.toggleStrap = function(on) {
+    state.strapVisible = on;
+    rebuildBag();
+  };
+
+  window.addToWishlist3D = function() {
+    const m = modelMeta[state.model];
+    const btn = document.querySelector('.ctrl-ctas .btn-primary');
+    btn.textContent = '✓ Guardado en favoritos';
+    btn.style.background = 'var(--soft-black)';
+    setTimeout(()=>{
+      btn.textContent = '♡ Guardar en favoritos';
+      btn.style.background = '';
+    }, 2500);
+  };
+
+  // ── Orbit controls (manual) ──
+  let isDragging = false, prevMouse = {x:0,y:0};
+  let spherical = {theta: 0.3, phi: Math.PI/2.5, radius: 3.2};
+
+  canvas.addEventListener('mousedown', e => { isDragging=true; prevMouse={x:e.clientX,y:e.clientY}; state.rotating=false; });
+  canvas.addEventListener('mousemove', e => {
+    if (!isDragging) return;
+    const dx = e.clientX - prevMouse.x;
+    const dy = e.clientY - prevMouse.y;
+    spherical.theta -= dx * 0.008;
+    spherical.phi = Math.max(0.3, Math.min(Math.PI*0.75, spherical.phi + dy*0.005));
+    prevMouse = {x:e.clientX, y:e.clientY};
+  });
+  document.addEventListener('mouseup', () => isDragging=false);
+
+  canvas.addEventListener('wheel', e => {
+    e.preventDefault();
+    spherical.radius = Math.max(1.8, Math.min(5, spherical.radius + e.deltaY * 0.004));
+  }, {passive:false});
+
+  // Touch support
+  let lastTouch = null;
+  canvas.addEventListener('touchstart', e => { lastTouch={x:e.touches[0].clientX,y:e.touches[0].clientY}; state.rotating=false; });
+  canvas.addEventListener('touchmove', e => {
+    if (!lastTouch) return;
+    const dx = e.touches[0].clientX - lastTouch.x;
+    const dy = e.touches[0].clientY - lastTouch.y;
+    spherical.theta -= dx * 0.01;
+    spherical.phi = Math.max(0.3, Math.min(Math.PI*0.75, spherical.phi + dy*0.006));
+    lastTouch = {x:e.touches[0].clientX, y:e.touches[0].clientY};
+    e.preventDefault();
+  }, {passive:false});
+  canvas.addEventListener('touchend', () => lastTouch=null);
+
+  // Hide hint after first interaction
+  let hintHidden = false;
+  canvas.addEventListener('mousedown', ()=>{
+    if (!hintHidden) { document.getElementById('hint3d').style.opacity='0'; hintHidden=true; }
+  });
+
+  // ── Auto-rotate when idle ──
+  let idleTimer;
+  function resetIdle() {
+    clearTimeout(idleTimer);
+    state.rotating = false;
+    idleTimer = setTimeout(() => state.rotating = true, 3000);
+  }
+  canvas.addEventListener('mouseup', resetIdle);
+  canvas.addEventListener('touchend', resetIdle);
+
+  // ── Resize ──
+  function resize() {
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    if (canvas.width !== w || canvas.height !== h) {
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    }
+  }
+
+  // ── Animate ──
+  let autoTheta = 0.3;
+  function animate() {
+    requestAnimationFrame(animate);
+    resize();
+
+    if (state.rotating) {
+      autoTheta += 0.006;
+      spherical.theta = autoTheta;
+    } else {
+      autoTheta = spherical.theta;
+    }
+
+    camera.position.x = spherical.radius * Math.sin(spherical.phi) * Math.sin(spherical.theta);
+    camera.position.y = spherical.radius * Math.cos(spherical.phi) + 0.5;
+    camera.position.z = spherical.radius * Math.sin(spherical.phi) * Math.cos(spherical.theta);
+    camera.lookAt(0, 0.2, 0);
+
+    renderer.render(scene, camera);
+  }
+
+  // ── Init ──
+  rebuildBag();
+  animate();
+})();
+</script>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section reveal">
+  <div class="newsletter-inner">
+    <p class="section-eyebrow">Newsletter</p>
+    <h2>Acceso <em>exclusivo</em></h2>
+    <p>Sé la primera en descubrir nuevas colecciones, acceso anticipado a rebajas y contenido de estilo. Sin spam, solo lo que importa.</p>
+    <div class="newsletter-form">
+      <input type="email" id="nl-email" placeholder="tu@email.com" aria-label="Email"/>
+      <button type="button" onclick="subscribeNewsletter()">Suscribirme</button>
+    </div>
+    <p class="newsletter-trust">🔒 Tu privacidad es sagrada. Cancela cuando quieras.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="/" class="footer-logo">EDNA <span>MODA</span></a>
+        <p>Bolsos y accesorios de diseño artesanal. Inspiración, estilo y substancia para la mujer contemporánea.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/ednamoda" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@ednamoda" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+          </a>
+          <a href="https://www.pinterest.com/ednamoda" target="_blank" rel="noopener" aria-label="Pinterest">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.428 1.808-2.428.852 0 1.265.64 1.265 1.408 0 .858-.546 2.141-.828 3.33-.236.995.499 1.806 1.476 1.806 1.772 0 3.136-1.867 3.136-4.562 0-2.385-1.716-4.052-4.165-4.052-2.837 0-4.5 2.127-4.5 4.326 0 .856.33 1.774.741 2.276a.3.3 0 01.069.287c-.076.311-.244.995-.277 1.134-.044.183-.145.222-.334.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.966-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+          </a>
+          <a href="https://wa.me/34614552289" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.992 16.342a2 2 0 01.094 1.167l-1.065 3.29a1 1 0 001.236 1.168l3.413-.998a2 2 0 011.099.092 10 10 0 10-4.777-4.719"/></svg>
+          </a>
+        </div>
+        <div class="lang-switch">
+          <button class="active">ES</button>
+          <span style="color:rgba(255,255,255,0.2)">|</span>
+          <button>EN</button>
+          <span style="color:rgba(255,255,255,0.2)">|</span>
+          <button>FR</button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Colecciones</h4>
+        <ul>
+          <li><a href="/products/category/novedades">Novedades</a></li>
+          <li><a href="/products/category/bolsos">Bolsos</a></li>
+          <li><a href="/products/category/bandoleras">Bandoleras</a></li>
+          <li><a href="/products/category/carteras">Carteras</a></li>
+          <li><a href="/products/category/accesorios">Accesorios</a></li>
+          <li><a href="/products/outlet">Outlet</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Descubre</h4>
+        <ul>
+          <li><a href="/about">Nuestra Historia</a></li>
+          <li><a href="/lookbook">Lookbook</a></li>
+          <li><a href="/quality">Calidad</a></li>
+          <li><a href="/sustainability">Sostenibilidad</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ayuda</h4>
+        <ul>
+          <li><a href="/faq">Preguntas Frecuentes</a></li>
+          <li><a href="/terms">Envíos</a></li>
+          <li><a href="/devoluciones">Devoluciones</a></li>
+          <li><a href="/privacidad">Privacidad</a></li>
+          <li><a href="/legal">Aviso Legal</a></li>
+          <li><a href="/cookies">Cookies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/34614552289">WhatsApp: +34 614 552 289</a></li>
+          <li><a href="mailto:hola@ednamoda.com">hola@ednamoda.com</a></li>
+          <li><a href="/products">Catálogo</a></li>
+        </ul>
+        <p style="font-size:11px; color:rgba(255,255,255,0.3); margin-top:12px;">Lun–Vie 9:00–18:00 CET</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Edna Moda. Todos los derechos reservados.</p>
+      <div class="footer-bottom-links">
+        <a href="/terms">Términos</a>
+        <a href="/privacidad">Privacidad</a>
+        <a href="/cookies">Cookies</a>
+      </div>
+      <p>Visa · Mastercard · PayPal · Bizum</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/34614552289?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20vuestros%20bolsos" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-menu-backdrop" onclick="closeMobileMenu()"></div>
+  <div class="mobile-menu-panel">
+    <div class="mobile-menu-close">
+      <button onclick="closeMobileMenu()" aria-label="Cerrar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <a href="/" style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;letter-spacing:0.2em;color:var(--charcoal);text-decoration:none;text-transform:uppercase;display:block;margin-bottom:28px;">EDNA <span style="color:var(--gold)">MODA</span></a>
+    <nav class="mobile-nav-links">
+      <a href="/products/category/novedades" class="new">✦ Novedades</a>
+      <a href="/products/category/bolsos">Bolsos</a>
+      <a href="/products/category/bandoleras">Bandoleras</a>
+      <a href="/products/category/carteras">Carteras</a>
+      <a href="/products/category/accesorios">Accesorios</a>
+      <a href="/lookbook">Lookbook</a>
+      <a href="/products/outlet">Outlet</a>
+      <a href="/about">Nuestra Historia</a>
+      <a href="/faq">Ayuda</a>
+    </nav>
+  </div>
+</div>
+
+<!-- Search Modal -->
+<div class="search-modal" id="search-modal" onclick="if(event.target===this)closeSearch()">
+  <div class="search-modal-box">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--muted);flex-shrink:0"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+    <input type="text" id="search-input" placeholder="Buscar bolsos, bandoleras..." autocomplete="off"/>
+    <button onclick="closeSearch()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  </div>
+</div>
+
+<!-- Cart Drawer -->
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-backdrop" onclick="closeCart()"></div>
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h3>Tu carrito</h3>
+      <button onclick="closeCart()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="cart-empty">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <p>Tu carrito está vacío</p>
+      <a href="/products" onclick="closeCart()">Explorar colección →</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Hero Slideshow
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.hero-slide');
+  const dots = document.querySelectorAll('.hero-dot');
+  let timer;
+
+  function goToSlide(n) {
+    slides[currentSlide].classList.remove('active');
+    dots[currentSlide].classList.remove('active');
+    currentSlide = (n + slides.length) % slides.length;
+    slides[currentSlide].classList.add('active');
+    dots[currentSlide].classList.add('active');
+    clearInterval(timer);
+    timer = setInterval(() => goToSlide(currentSlide + 1), 5500);
+  }
+
+  timer = setInterval(() => goToSlide(currentSlide + 1), 5500);
+
+  // Scroll Reveal
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Search
+  function openSearch() { document.getElementById('search-modal').classList.add('open'); setTimeout(()=>document.getElementById('search-input').focus(),100); }
+  function closeSearch() { document.getElementById('search-modal').classList.remove('open'); }
+  document.getElementById('search-input').addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeSearch();
+    if (e.key === 'Enter' && e.target.value.trim()) window.location.href = '/products?q=' + encodeURIComponent(e.target.value.trim());
+  });
+
+  // Cart
+  function openCart() { document.getElementById('cart-drawer').classList.add('open'); document.body.style.overflow='hidden'; }
+  function closeCart() { document.getElementById('cart-drawer').classList.remove('open'); document.body.style.overflow=''; }
+
+  // Mobile menu
+  function openMobileMenu() { document.getElementById('mobile-menu').classList.add('open'); document.body.style.overflow='hidden'; }
+  function closeMobileMenu() { document.getElementById('mobile-menu').classList.remove('open'); document.body.style.overflow=''; }
+
+  document.addEventListener('keydown', e => { if (e.key==='Escape') { closeSearch(); closeCart(); closeMobileMenu(); } });
+
+  // Newsletter
+  function subscribeNewsletter() {
+    const input = document.getElementById('nl-email');
+    const email = input.value.trim();
+    if (!email || !email.includes('@')) { input.style.outline='2px solid var(--red-accent)'; input.focus(); return; }
+    input.style.outline = '2px solid var(--gold)';
+    input.value = '';
+    input.placeholder = '¡Gracias! Ya eres parte de Edna Moda ✦';
+    setTimeout(() => { input.placeholder = 'tu@email.com'; input.style.outline = ''; }, 4000);
+  }
+</script>
+</body>
+</html>
